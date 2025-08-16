@@ -1,0 +1,15 @@
+Welcome to the Calculus Calculator!
+
+Supported operations:
+- Derivative
+- Integral
+- Limit
+- Laplace Transform
+- Fourier Transform
+
+Syntax examples:
+- Use ** for powers (e.g., x**2)
+- Use sin(x), cos(x), exp(x), log(x)
+- Use / for division
+
+For more help, contact support or see the documentation.

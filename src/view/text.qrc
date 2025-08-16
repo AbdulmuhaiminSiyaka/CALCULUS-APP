@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/texts">
+    <file>help.txt</file>
+  </qresource>
+</RCC>
